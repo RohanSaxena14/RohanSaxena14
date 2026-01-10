@@ -59,7 +59,6 @@ I'm an AI specialist with over three years of experience building production-gra
 - 📧 Email: rohaan.saxena14@gmail.com
 - 💼 LinkedIn: [rohan-saxena-2846a5163](https://linkedin.com/in/rohan-saxena-2846a5163)
 - 📱 Phone: +91 9760496704
-- 
 ---
 
 *💡 "Building AI systems that understand and speak India's languages"*
